@@ -1,0 +1,16 @@
+{
+  "total_requests": 500,
+  "resumed_from_checkpoint": 0,
+  "processed_now": 500,
+  "succeeded": 500,
+  "failed": 0,
+  "total_retries": 0,
+  "validation_failures": 0,
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "provider": "deterministic",
+  "model": "gpt-6.2-sol",
+  "failed_cases": [],
+  "duration_seconds": 1033.71
+}
